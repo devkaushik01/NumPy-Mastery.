@@ -1,0 +1,2 @@
+# NumPy-Mastery.
+A practical implementation of NumPy fundamentals including array creation, broadcasting, and logical filtering to analyze a week of simulated stock market data.
